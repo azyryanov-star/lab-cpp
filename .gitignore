@@ -1,0 +1,28 @@
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.out
+/lab_1/test_bitarray
+/lab_2/life
+/lab_4/csv_parser
+/lab_4/csv_tests*
+
+# Local secrets and editor files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.vscode/
+.idea/
+
+# Credential material
+*.secret
+*.credentials
+*id_rsa*
+*id_ed25519*
+credentials.json
+secrets.json
